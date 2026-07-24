@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Typing SVG Banner -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=6E40C9&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Ibrahim+Ahmed+%F0%9F%91%8B;AI+Engineer+in+Progress+%F0%9F%A4%96;Building+Real+AI+Solutions+%F0%9F%9A%80;Python+%7C+ML+%7C+NLP+%7C+RAG+%7C+FastAPI)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=6E40C9&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Ibrahim+Ahmed+%F0%9F%91%8B;AI%2FML+Engineer;Building+Multi-Agent+%26+RAG+Systems+%F0%9F%9A%80;Python+%7C+ML+%7C+RAG+%7C+CrewAI+%7C+FastAPI)](https://git.io/typing-svg)
 
 <img src="https://komarev.com/ghpvc/?username=syedibrahimdev&label=Profile%20Views&color=6E40C9&style=flat" alt="profile views" />
 
@@ -11,14 +11,14 @@
 
 ## 🧠 About Me
 
-I'm **Syed Ibrahim Ahmed**, an aspiring **AI Engineer** based in **Karachi, Pakistan**, currently in my Final Year at **Iqra University**.
+I'm **Syed Ibrahim Ahmed**, an **AI/ML Engineer** based in **Karachi, Pakistan**, currently in my Final Year at **Iqra University**.
 
-I build AI systems that solve real problems — from voice-powered call centers to RAG pipelines and ML prediction systems. My work sits at the intersection of **Python, Machine Learning, NLP, and Generative AI**.
+I build AI systems that solve real problems — multi-agent voice platforms, production-style RAG pipelines, and deployed ML prediction systems. My work sits at the intersection of **Python, Machine Learning, Data Science, and Agentic AI**.
 
 - 🎓 **Final Year Student** — Iqra University, Karachi
-- 🤖 **Building:** AI-powered voice systems, RAG pipelines, and production-ready ML apps
+- 🤖 **Building:** AgentVoice AI (multi-agent voice platform for healthcare) and Nova (AI personal assistant agent)
 - 🌱 **Currently Learning:** Advanced RAG, LLM Agents, MLOps, Vector Search
-- 🚀 **Goal:** AI Engineer at a product-first company
+- 🚀 **Goal:** AI/ML Engineer role in Machine Learning, Data Science, or Agentic AI
 - 🗣️ **Languages:** Urdu, English
 - 📍 **Location:** Karachi, Pakistan
 
@@ -29,42 +29,51 @@ I build AI systems that solve real problems — from voice-powered call centers 
 ### Languages & Core
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### Machine Learning & AI
+### Machine Learning & Data Science
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge&logo=xgboost&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 
-### Generative AI & LLMs
+### Generative AI, Agents & LLMs
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF6B35?style=for-the-badge&logo=robotframework&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge&logo=databricks&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-### Backend & APIs
+### Voice & Real-Time
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+
+### Backend & Deployment
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-### Frontend & Deployment
+### Frontend & Interfaces
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Stack | Live |
+| Project | Description | Stack | Link |
 |--------|-------------|-------|------|
-| 🗣️ [Urdu PDF Summarizer & Q&A](https://github.com/syedibrahimdev/Urdu-PDF-Summarizer-Q-A-Chatbot) | AI chatbot that reads Urdu PDFs and answers questions | Gemini · Streamlit · pdfplumber | [Demo →](https://github.com/syedibrahimdev/Urdu-PDF-Summarizer-Q-A-Chatbot) |
-| 🏡 [Dream House Price Predictor](https://github.com/syedibrahimdev/Dream-House-Price-Predictor) | End-to-end ML pipeline with 93% R² accuracy | XGBoost · SHAP · Streamlit | [Demo →](https://github.com/syedibrahimdev/Dream-House-Price-Predictor) |
-| 🖥️ [OS Memory Management Simulator](https://github.com/syedibrahimdev/OS-Memory-Management-Simulator) | Simulates FIFO, LRU, Optimal page replacement algorithms | Python · Matplotlib | [Repo →](https://github.com/syedibrahimdev/OS-Memory-Management-Simulator) |
-| 🔤 [SimpleLang Syntax Analyzer](https://github.com/syedibrahimdev/SimpleLang-Syntax-Analyzer) | Tokenizer + parser for a custom programming language | Python · Compiler Design | [Repo →](https://github.com/syedibrahimdev/SimpleLang-Syntax-Analyzer) |
-| 📊 [Adaptive Data Sorter](https://github.com/syedibrahimdev/Adaptive-Data-Sorter) | Benchmarks and selects the optimal sorting algorithm at runtime | Python · Algorithms | [Repo →](https://github.com/syedibrahimdev/Adaptive-Data-Sorter) |
+| 📞 AgentVoice AI | Multi-agent outbound voice platform for healthcare (patient reminders, rescheduling). Backend dev + QA lead, 3-person team. Phase 1 complete. | CrewAI · Twilio · Deepgram · ElevenLabs · ChromaDB | Private repo |
+| 🤝 [Nova — AI Personal Assistant](https://github.com/syedibrahimdev/nova-assistant) | Autonomous agent managing inbox, calendar, tasks, notes & expenses via one conversational interface | n8n · Gemini · Streamlit | [Repo →](https://github.com/syedibrahimdev/nova-assistant) |
+| 🎫 [AI Support Ticket Triage & RAG Auto-Resolver](https://github.com/syedibrahimdev/AI-Support-Triage-RAG) | Classifies, resolves via RAG, and escalates support tickets with zero manual intervention | n8n · Gemini · Supabase pgvector | [Repo →](https://github.com/syedibrahimdev/AI-Support-Triage-RAG) |
+| 📉 [Customer Churn Prediction](https://github.com/syedibrahimdev/Customer-Churn-Prediction) | End-to-end churn model, 0.845 ROC-AUC, with FastAPI backend + Streamlit dashboard | XGBoost · SHAP · FastAPI | [Repo →](https://github.com/syedibrahimdev/Customer-Churn-Prediction) |
+| ☀️ [Solarize-Karachi](https://github.com/syedibrahimdev/Solarize-Karachi) | Solar energy output prediction platform; diagnosed and fixed a train/serve skew bug | Python · ML · Jupyter | [Repo →](https://github.com/syedibrahimdev/Solarize-Karachi) |
+| 🕸️ [Web Scraper Toolkit](https://github.com/syedibrahimdev/web-scraper-toolkit) | Three independent scrapers (business auditor, admissions data, AI/ML job listings) with anti-bot-detection workarounds | Python · Web Scraping | [Repo →](https://github.com/syedibrahimdev/web-scraper-toolkit) |
+| 🏡 [Dream House Price Predictor](https://github.com/syedibrahimdev/Dream-House-Price-Predictor) | End-to-end ML pipeline, 0.93 R², with SHAP explainability | XGBoost · SHAP · Streamlit | [Repo →](https://github.com/syedibrahimdev/Dream-House-Price-Predictor) |
+| 🗣️ [StudyBuddy — Urdu PDF Summarizer & Q&A](https://github.com/syedibrahimdev/Urdu-PDF-Summarizer-Q-A-Chatbot) | AI chatbot reading Urdu PDFs with OCR fallback for scanned docs | Gemini · Streamlit · Tesseract | [Repo →](https://github.com/syedibrahimdev/Urdu-PDF-Summarizer-Q-A-Chatbot) |
 
 ---
 
@@ -89,11 +98,12 @@ I build AI systems that solve real problems — from voice-powered call centers 
 
 ```python
 ibrahim = {
-    "role"       : "AI Engineer (in progress)",
+    "role"       : "AI/ML Engineer",
     "university" : "Iqra University — Final Year",
-    "focus"      : ["RAG Pipelines", "LLM Agents", "ML Systems", "FastAPI"],
+    "building"   : ["AgentVoice AI (Phase 2 — inbound handling)", "Nova AI Assistant"],
+    "focus"      : ["Multi-Agent Systems", "RAG Pipelines", "Machine Learning", "FastAPI"],
     "learning"   : ["Advanced RAG", "Vector Search", "MLOps", "LLM Fine-tuning"],
-    "open_to"    : ["Internships", "AI Projects", "Collaborations"],
+    "open_to"    : ["AI/ML Engineering Roles", "Data Science Roles", "Internships"],
 }
 ```
 
@@ -109,7 +119,6 @@ ibrahim = {
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:syedibrahimahmed27@gmail.com)
 
 </div>
-
 ---
 
 <div align="center">
