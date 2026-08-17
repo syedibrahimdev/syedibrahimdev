@@ -113,15 +113,9 @@ ibrahim = {
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/syed-ibrahim-ahmed-6aa304247)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/syed-ibrahim-ahmed)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/syedibrahimdev)
-[![Portfolio](https://img.shields.io/badge/Portfolio-6E40C9?style=for-the-badge&logo=githubpages&logoColor=white)]([https://syedibrahimdev.github.io](https://portfolio-mu-two-7wohobz1zf.vercel.app/))
+[![Portfolio](https://img.shields.io/badge/Portfolio-6E40C9?style=for-the-badge&logo=githubpages&logoColor=white)](https://portfolio-mu-two-7wohobz1zf.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:syedibrahimahmed27@gmail.com)
 
-</div>
-
----
-
-<div align="center">
-  <i>"Build things that matter. Ship things that work."</i>
 </div>
