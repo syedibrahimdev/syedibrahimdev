@@ -12,7 +12,7 @@ I'm **Syed Ibrahim Ahmed**, an AI/ML engineer in **Karachi, Pakistan**, finishin
 
 I build AI systems in Python and measure them against baselines: hybrid retrieval, tool-calling agents, voice agents, computer vision and tabular ML. Where a result has a catch, I say so in the project's README.
 
-- 🤖 **Building:** AgentVoice AI, a healthcare voice-agent platform (team project, 3 people)
+- 🤖 **Building:** AgentVoice AI, a healthcare voice-agent platform (final-year project, team of 3)
 - 🧭 **Early stage:** FieldPulse, an offline-first HVAC field-service platform (private repo, planning phase, no features yet)
 - 🌱 **Learning:** advanced RAG evaluation, LLM agents, MLOps, vector search
 - 🚀 **Looking for:** AI/ML engineering, data science and backend roles, including internships
